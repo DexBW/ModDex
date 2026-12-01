@@ -1,0 +1,8 @@
+COMO COMPILAR
+1. Instale o JDK 21.
+2. Baixe o template em https://fabricmc.net/develop (Minecraft 1.21.11) e extraia.
+3. Copie a pasta "src" deste projeto por cima da "src" do template
+   (e ajuste o nome/versoes no gradle.properties se precisar).
+4. Rode: ./gradlew build   (Windows: gradlew.bat build)
+5. O .jar fica em build/libs/ (use o que NAO termina em -sources).
+6. Coloque na pasta mods junto com o Fabric API.
